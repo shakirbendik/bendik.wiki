@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=1305261054"><img height="200" src="https://images-eu.ssl-images-amazon.com/images/I/619cwjz4EHL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : David Neubauer</p><p>Pages : 648 pages</p><p>Publisher : Wadsworth Publishing 2016-01-01</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=1305261054"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">Open this book and step into America s court system! With Neubauer and Fradella s best-selling text, you will see for yourself what it is like to be a judge, a prosecutor, a defense attorney, and more. This fascinating and well-researched text gives you a realistic sense of being in the courthouse, enabling you to quickly gain an understanding of what it is like to work in and be a part of the American criminal justice system. The book s approach, which focuses on the courthouse "players," makes it easy to understand each person s important role in bringing a case through the court process. Throughout the text, the authors highlight not only the pivotal role of the criminal courts but also the court s importance and impact on society as a whole.</blockquote>
+</blockquote>
