@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=0131421131"><img height="200" src="https://images-eu.ssl-images-amazon.com/images/I/41rV3JlEYjL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : John O. Cooper</p><p>Pages : 800 pages</p><p>Publisher : Pearson 2006-12-28</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=0131421131"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">Applied Behavior Analysis The long-awaited second edition of the classic textbook, Applied Behavior Analysis, provides a comprehensive, in-depth discussion of the field, providing a complete description of the principles and procedures needed to systematically change socially significant behavior and to understand the reasons for that change. The authors goal in revising this best-selling text was to introduce students to... Full description</blockquote>
+</blockquote>
