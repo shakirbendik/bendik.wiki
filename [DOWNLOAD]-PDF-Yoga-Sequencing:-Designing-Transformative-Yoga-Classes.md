@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=1583944974"><img height="200" src="https://images-eu.ssl-images-amazon.com/images/I/41bWyqlWByL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Mark Stephens</p><p>Pages : 352 pages</p><p>Publisher : North Atlantic Books,U.S. 2012-10-15</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=1583944974"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">Written for a broad yoga market that includes teachers, teacher trainers, studio owners, and students, Yoga Sequencing presents 67 sequences of poses designed for a range of yoga student experience and offers a comprehensive resource for designing and refining yoga classes. Drawing on ancient yoga philosophy and contemporary teaching methods, Yoga Sequencing: Designing Transformative Yoga Classes presents detailed instructions and photos for 67 sequences of yoga poses that include multiple sequences for students at all levels, children and teens, women across the life cycle, seniors, people with depression and anxiety, and poses for each of the major chakras and ayurvedic constitutions.</blockquote>
+</blockquote>
