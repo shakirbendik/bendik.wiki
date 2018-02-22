@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=0310750628"><img height="200" src="https://images-eu.ssl-images-amazon.com/images/I/51DluS3jbiL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Whee Winn</p><p>Pages : 130 pages</p><p>Publisher : Zonderkidz 2016-02-02</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=0310750628"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">Knock, knock. Who s there? Don t get so excited, it s just a joke. Knock, knock. Who s there? Anita to borrow a pencil. New from Zonderkidz, here s a collection of knock-knock jokes that is both hilarious and wholesome. Lots of Knock-Knock Jokes for Kids is sure to send every kid you know to his knees in a breath-stealing, side-splitting, uncontrollable fit of giggles. It s that funny. And with more than 350 jokes, the laughs are sure to never quit. This collection provides fun for the whole family and includes bonus Q& A jokes and riddles too!</blockquote>
+</blockquote>
